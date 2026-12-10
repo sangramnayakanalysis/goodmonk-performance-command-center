@@ -1,5 +1,958 @@
 {
-  "generated_at": "2026-12-10T04:57:16",
-  "products": [],
-  "overall_success_rate": null
+  "generated_at": "2026-12-10T20:33:12",
+  "products": [
+    {
+      "product_name": "H50+",
+      "latest_status": "Failed",
+      "latest_failed_step": "checkout",
+      "latest_duration_seconds": 42.85,
+      "latest_details": {
+        "product_name": "H50+",
+        "product_url": "https://www.goodmonk.in/products/good-monk-50-nutrition-mix",
+        "started_at": "2026-12-10T20:31:42",
+        "finished_at": "2026-12-10T20:32:25",
+        "success": false,
+        "failed_step": "checkout",
+        "total_duration_seconds": 42.85,
+        "steps": [
+          {
+            "step_name": "homepage",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Good Monk - As Seen on Shark Tank | India's First Nutrition Health Mix",
+            "load_time_seconds": 10.74,
+            "console_errors": [
+              "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n",
+              "Failed to load resource: the server responded with a status of 403 ()",
+              "Failed to load resource: the server responded with a status of 404 ()",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "GET https://shop.app/pay/hop?analytics_trace_id=4d56ea36-c990-4034-8a10-c84f6a759b4e&target_origin=https%3A%2F%2Fwww.goodmonk.in&client_handle=good-monk.myshopify.com \u2014 net::ERR_BLOCKED_BY_RESPONSE",
+              "GET https://cdn.shopify.com/s/files/1/0748/8710/2770/files/PDP_1_200x200.jpg?v=1796707139 \u2014 net::ERR_ABORTED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [
+              "",
+              ""
+            ],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "collection",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Health Mix Powder Supplements Online for Daily Wellness \u2013 Good Monk",
+            "load_time_seconds": 10.32,
+            "console_errors": [
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "GET https://sr-cdn.shiprocket.in/sr-promise/static/iframe.html \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/apps/webengage/storefront \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934703624&cv=11&fst=1796934703624&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c90v9105248862za200zd9105248862xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~120213116~120385423~123322203~124706729~124706737&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2F&rcb=13&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a79b58-B81C-48F4-82D2-4864191D2DA1&excid=shp.fa84ed73-a65a-4b4f-be94-5bcd4c70b567&tiba=Good%20Monk%20-%20As%20Seen%20on%20Shark%20Tank%20%7C%20India%27s%20First%20Nutrition%20Health%20Mix&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1400354704.1796934704&ec_mode=c&oid=GG_538426257.1796934704&oidsrc=3&ecsid=2144542451.1796934704&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2F&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://shpfy-wbp.getbob.link/webpixel/echo \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://shopify-popup-client-scripts.s3.us-east-2.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://cdn.s3.pop-convert.com/pcjs.production.min.js?unique_id=good-monk.myshopify.com&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://script.pop-convert.com/new-micro/production.pc.min.js?unique_id=good-monk.myshopify.com&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://cdn.shopify.com/s/files/1/0597/3783/3627/files/tptinstall.min.js?v=1718591634&t=tapita-seo-script-tags&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/polyfills.C0213e3O.js \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "product",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Nutrition Mix: Multivitamin Powder For Seniors In Sachets | Good Monk",
+            "load_time_seconds": 10.73,
+            "console_errors": [
+              "Failed to load resource: the server responded with a status of 500 ()",
+              "A bad HTTP response code (500) was received when fetching the script.",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934713803&cv=11&fst=1796934713803&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c90v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737~124896446&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&rcb=3&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a7c16a-8200-4BD5-42AB-4D5B3F8BFC83&excid=shp.fa84ed73-a65a-4b4f-be94-5bcd4c70b567&tiba=Health%20Mix%20Powder%20Supplements%20Online%20for%20Daily%20Wellness%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1400354704.1796934704&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1731762575.1796934714&oidsrc=3&ecsid=2144542451.1796934704&_tu=ABI&gcl_ctr=2~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fcollections%2Fall&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.Qf-Fj5rL.js \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "select_variant",
+            "success": true,
+            "http_status": null,
+            "page_title": "",
+            "load_time_seconds": 0.02,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "No variant selector present (likely a single-variant product) \u2014 skipped.",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "add_to_cart",
+            "success": true,
+            "http_status": null,
+            "page_title": "Nutrition Mix: Multivitamin Powder For Seniors In Sachets | Good Monk",
+            "load_time_seconds": 0.25,
+            "console_errors": [
+              "Failed to load resource: the server responded with a status of 500 ()",
+              "A bad HTTP response code (500) was received when fetching the script."
+            ],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "cart",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 10.52,
+            "console_errors": [
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934724942&cv=11&fst=1796934724942&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c90v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix&top=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix&rcb=7&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a7ecd1-2C71-42E9-8EFC-3F6AF950AE8F&excid=shp.fa84ed73-a65a-4b4f-be94-5bcd4c70b567&tiba=Nutrition%20Mix%3A%20Multivitamin%20Powder%20For%20Seniors%20In%20Sachets%20%7C%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1400354704.1796934704&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_935901217.1796934725&oidsrc=3&ecsid=2144542451.1796934704&_tu=ABI&gcl_ctr=3~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fproducts%2Fgood-monk-50-nutrition-mix&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934724945&cv=11&fst=1796934724945&fmt=8&bg=ffffff&guid=ON&async=1&en=view_item&gtm=45be6c90v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix%3Fvariant%3D45625354027314&rcb=7&label=uVeGCJ6Fn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a7ecd9-DB9F-42A2-FECA-66678666B45B&excid=shp.fa84ed73-a65a-4b4f-be94-5bcd4c70b567&frm=0&tiba=Nutrition%20Mix%3A%20Multivitamin%20Powder%20For%20Seniors%20In%20Sachets%20%7C%20Good%20Monk&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&value=649&currency_code=INR&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1400354704.1796934704&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_14438771.1796934725&oidsrc=3&ecsid=2144542451.1796934704&_tu=ABI&gcl_ctr=4~0~0~0&data=event%3Dview_item%3Bshopify_event_name%3Dproduct_viewed%3Becomm_prodid%3Dshopify_IN_8469030338866_45625354027314%3Becomm_totalvalue%3D649%3Becomm_pagetype%3Dproduct&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://autechadz.com/p21p9bd101u6uu7kb7bqb0b7.js \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/cart/add \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "GET https://app.sagepilot.ai/logo.svg \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/products/plant-protein-for-rotis \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/products/good-monk \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "checkout",
+            "success": false,
+            "http_status": null,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 0.04,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": "/home/runner/work/goodmonk-performance-command-center/goodmonk-performance-command-center/journey_screenshots/H50+_checkout_FAILED.png",
+            "error_message": "None of the configured selectors matched a visible element: [\"[data-testid='checkout-button']\", \"button[name='checkout']\", \"[aria-label*='Checkout' i]\", 'role=button[name=/checkout/i]', \"button:has-text('Checkout'), a:has-text('Checkout')\", '#checkout, .cart__checkout-button']",
+            "retried": 0,
+            "permanent_failure": true
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "date": "2026-11-04",
+          "time": "04:13:52",
+          "success": false
+        },
+        {
+          "date": "2026-11-05",
+          "time": "08:54:30",
+          "success": false
+        },
+        {
+          "date": "2026-11-06",
+          "time": "22:42:01",
+          "success": false
+        },
+        {
+          "date": "2026-11-07",
+          "time": "16:06:24",
+          "success": false
+        },
+        {
+          "date": "2026-11-07",
+          "time": "20:06:34",
+          "success": false
+        },
+        {
+          "date": "2026-11-08",
+          "time": "11:02:25",
+          "success": false
+        },
+        {
+          "date": "2026-11-08",
+          "time": "17:00:27",
+          "success": false
+        },
+        {
+          "date": "2026-11-09",
+          "time": "00:29:59",
+          "success": false
+        },
+        {
+          "date": "2026-11-09",
+          "time": "07:32:22",
+          "success": false
+        },
+        {
+          "date": "2026-11-09",
+          "time": "18:08:16",
+          "success": false
+        },
+        {
+          "date": "2026-11-10",
+          "time": "01:57:00",
+          "success": false
+        },
+        {
+          "date": "2026-11-10",
+          "time": "09:06:28",
+          "success": false
+        },
+        {
+          "date": "2026-11-10",
+          "time": "22:47:44",
+          "success": false
+        },
+        {
+          "date": "2026-11-11",
+          "time": "02:32:30",
+          "success": false
+        },
+        {
+          "date": "2026-11-13",
+          "time": "12:50:33",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "07:30:08",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "15:15:28",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "20:46:48",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "07:36:13",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "17:49:02",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "01:17:37",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "22:21:48",
+          "success": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "20:33:09",
+          "success": false
+        }
+      ],
+      "total_runs": 23,
+      "successful_runs": 0
+    },
+    {
+      "product_name": "Fiber Fix",
+      "latest_status": "Failed",
+      "latest_failed_step": "checkout",
+      "latest_duration_seconds": 43.2,
+      "latest_details": {
+        "product_name": "Fiber Fix",
+        "product_url": "https://www.goodmonk.in/products/fiber-fix",
+        "started_at": "2026-12-10T20:32:25",
+        "finished_at": "2026-12-10T20:33:08",
+        "success": false,
+        "failed_step": "checkout",
+        "total_duration_seconds": 43.2,
+        "steps": [
+          {
+            "step_name": "homepage",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Good Monk - As Seen on Shark Tank | India's First Nutrition Health Mix",
+            "load_time_seconds": 10.87,
+            "console_errors": [
+              "Failed to load resource: the server responded with a status of 404 ()",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Failed to load resource: the server responded with a status of 500 ()"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "GET https://cdn.shopify.com/s/files/1/0748/8710/2770/files/PDP_1_200x200.jpg?v=1796707139 \u2014 net::ERR_ABORTED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [
+              "",
+              ""
+            ],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "collection",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Health Mix Powder Supplements Online for Daily Wellness \u2013 Good Monk",
+            "load_time_seconds": 10.28,
+            "console_errors": [
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934746539&cv=11&fst=1796934746539&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c91h2v9105248862za200zb9121797017zd9121797017xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~117227716~120213116~120385423~121399758~123322201~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2F&rcb=15&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a84193-9A6E-47B8-9281-EFC2CD4C058A&excid=shp.5adcf756-8a27-4338-9a8b-e639074572a7&tiba=Good%20Monk%20-%20As%20Seen%20on%20Shark%20Tank%20%7C%20India%27s%20First%20Nutrition%20Health%20Mix&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2041060745.1796934746&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_100691722.1796934747&oidsrc=3&ecsid=1064807361.1796934747&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2F&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://shpfy-wbp.getbob.link/webpixel/echo \u2014 net::ERR_ABORTED",
+              "GET https://cdn.shopify.com/proxy/7782de10772137f6e53c258d049eff66ad5f7cd5f38c6a19cd51759f2d7bf62d/api.goaffpro.com/loader.js?shop=good-monk.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://shopify-popup-client-scripts.s3.us-east-2.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://cdn.s3.pop-convert.com/pcjs.production.min.js?unique_id=good-monk.myshopify.com&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://script.pop-convert.com/new-micro/production.pc.min.js?unique_id=good-monk.myshopify.com&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://sr-cdn.shiprocket.in/sr-promise/static/uc.js?channel_id=4&sr_company_id=4554117&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shop/files/Slide_1_1d6cba61-397e-4378-95b3-c0aa593f9224.png?v=1789977210&width=150 \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/polyfills.C0213e3O.js \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "product",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Fibre Mix: Best Fibre Supplement Powder in India for digestion \u2013 Good Monk",
+            "load_time_seconds": 10.65,
+            "console_errors": [
+              "Failed to load resource: the server responded with a status of 500 ()",
+              "A bad HTTP response code (500) was received when fetching the script.",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934756817&cv=11&fst=1796934756817&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c91h2v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938466~115938469~117227716~119793972~120213116~120385422~121399758~123322201~124706729~124706737~124896445&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&rcb=9&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a868f0-0606-4D9A-7EC7-4F17513BA5F7&excid=shp.5adcf756-8a27-4338-9a8b-e639074572a7&tiba=Health%20Mix%20Powder%20Supplements%20Online%20for%20Daily%20Wellness%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2041060745.1796934746&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1330491035.1796934757&oidsrc=3&ecsid=1064807361.1796934747&_tu=ABI&gcl_ctr=2~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fcollections%2Fall&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/918d9927.B2YMr5pB.js \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "select_variant",
+            "success": true,
+            "http_status": null,
+            "page_title": "",
+            "load_time_seconds": 0.02,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "No variant selector present (likely a single-variant product) \u2014 skipped.",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "add_to_cart",
+            "success": true,
+            "http_status": null,
+            "page_title": "Fibre Mix: Best Fibre Supplement Powder in India for digestion \u2013 Good Monk",
+            "load_time_seconds": 0.27,
+            "console_errors": [
+              "Failed to load resource: the server responded with a status of 500 ()",
+              "A bad HTTP response code (500) was received when fetching the script."
+            ],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "cart",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 10.82,
+            "console_errors": [
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934767886&cv=11&fst=1796934767886&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c91h2v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~117227716~120213116~120385422~121399758~123322201~124706729~124706737&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&top=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&rcb=14&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a8940e-72E3-4422-8C04-2B78965E39FA&excid=shp.5adcf756-8a27-4338-9a8b-e639074572a7&tiba=Fibre%20Mix%3A%20Best%20Fibre%20Supplement%20Powder%20in%20India%20for%20digestion%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2041060745.1796934746&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_367524272.1796934768&oidsrc=3&ecsid=1064807361.1796934747&_tu=ABI&gcl_ctr=3~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fproducts%2Ffiber-fix&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934767890&cv=11&fst=1796934767890&fmt=8&bg=ffffff&guid=ON&async=1&en=view_item&gtm=45be6c91h2v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~117227716~120213116~120385422~121399758~123322201~124706729~124706737&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix%3Fvariant%3D49339502788914&rcb=14&label=uVeGCJ6Fn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a89413-483E-41C0-2F26-FB16750C4A59&excid=shp.5adcf756-8a27-4338-9a8b-e639074572a7&frm=0&tiba=Fibre%20Mix%3A%20Best%20Fibre%20Supplement%20Powder%20in%20India%20for%20digestion%20%E2%80%93%20Good%20Monk&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&value=749&currency_code=INR&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2041060745.1796934746&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_830052627.1796934768&oidsrc=3&ecsid=1064807361.1796934747&_tu=ABI&gcl_ctr=4~0~0~0&data=event%3Dview_item%3Bshopify_event_name%3Dproduct_viewed%3Becomm_prodid%3Dshopify_IN_9636753768754_49339502788914%3Becomm_totalvalue%3D749%3Becomm_pagetype%3Dproduct&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://autechadz.com/p21p9bd101u6uu7kb7bqb0b7.js \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/products/plant-protein-for-rotis \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/4d1f87e8.eDGgfjjy.js \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cart.js \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cart?section_id=main-cart-items \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "checkout",
+            "success": false,
+            "http_status": null,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 0.04,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": "/home/runner/work/goodmonk-performance-command-center/goodmonk-performance-command-center/journey_screenshots/FF_checkout_FAILED.png",
+            "error_message": "None of the configured selectors matched a visible element: [\"[data-testid='checkout-button']\", \"button[name='checkout']\", \"[aria-label*='Checkout' i]\", 'role=button[name=/checkout/i]', \"button:has-text('Checkout'), a:has-text('Checkout')\", '#checkout, .cart__checkout-button']",
+            "retried": 0,
+            "permanent_failure": true
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "date": "2026-11-04",
+          "time": "04:13:52",
+          "success": false
+        },
+        {
+          "date": "2026-11-05",
+          "time": "08:54:31",
+          "success": false
+        },
+        {
+          "date": "2026-11-06",
+          "time": "22:42:02",
+          "success": false
+        },
+        {
+          "date": "2026-11-07",
+          "time": "16:06:24",
+          "success": false
+        },
+        {
+          "date": "2026-11-07",
+          "time": "20:06:35",
+          "success": false
+        },
+        {
+          "date": "2026-11-08",
+          "time": "11:02:26",
+          "success": false
+        },
+        {
+          "date": "2026-11-08",
+          "time": "17:00:27",
+          "success": false
+        },
+        {
+          "date": "2026-11-09",
+          "time": "00:29:59",
+          "success": false
+        },
+        {
+          "date": "2026-11-09",
+          "time": "07:32:23",
+          "success": false
+        },
+        {
+          "date": "2026-11-09",
+          "time": "18:08:17",
+          "success": false
+        },
+        {
+          "date": "2026-11-10",
+          "time": "01:57:01",
+          "success": false
+        },
+        {
+          "date": "2026-11-10",
+          "time": "09:06:29",
+          "success": false
+        },
+        {
+          "date": "2026-11-10",
+          "time": "22:47:45",
+          "success": false
+        },
+        {
+          "date": "2026-11-11",
+          "time": "02:32:30",
+          "success": false
+        },
+        {
+          "date": "2026-11-13",
+          "time": "12:50:33",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "07:30:08",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "15:15:28",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "20:46:48",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "07:36:13",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "17:49:02",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "01:17:38",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "22:21:49",
+          "success": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "20:33:10",
+          "success": false
+        }
+      ],
+      "total_runs": 23,
+      "successful_runs": 0
+    },
+    {
+      "product_name": "FNM",
+      "latest_status": "Failed",
+      "latest_failed_step": "checkout",
+      "latest_duration_seconds": 43.38,
+      "latest_details": {
+        "product_name": "FNM",
+        "product_url": "https://www.goodmonk.in/products/good-monk",
+        "started_at": "2026-12-10T20:30:59",
+        "finished_at": "2026-12-10T20:31:42",
+        "success": false,
+        "failed_step": "checkout",
+        "total_duration_seconds": 43.38,
+        "steps": [
+          {
+            "step_name": "homepage",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Good Monk - As Seen on Shark Tank | India's First Nutrition Health Mix",
+            "load_time_seconds": 11.47,
+            "console_errors": [
+              "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n",
+              "Failed to load resource: the server responded with a status of 403 ()",
+              "Failed to load resource: the server responded with a status of 404 ()",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "GET https://shop.app/pay/hop?analytics_trace_id=421e4eee-be15-4565-8bbd-a3ecc5b51b52&target_origin=https%3A%2F%2Fwww.goodmonk.in&client_handle=good-monk.myshopify.com \u2014 net::ERR_BLOCKED_BY_RESPONSE",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [
+              "",
+              ""
+            ],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "collection",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Health Mix Powder Supplements Online for Daily Wellness \u2013 Good Monk",
+            "load_time_seconds": 10.25,
+            "console_errors": [
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934660130&cv=11&fst=1796934660130&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c90v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616985~115938465~115938469~119404696~120213116~120385422~123322201~124706729~124706737&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2F&rcb=11&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a6f0dc-BF14-451E-5166-D65A22445026&excid=shp.05fd76c1-e439-40d2-b88f-fce640d9c710&tiba=Good%20Monk%20-%20As%20Seen%20on%20Shark%20Tank%20%7C%20India%27s%20First%20Nutrition%20Health%20Mix&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1120920752.1796934660&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_464591572.1796934660&oidsrc=3&ecsid=685188401.1796934660&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2F&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/apps/webengage/storefront \u2014 net::ERR_ABORTED",
+              "GET https://shpfy-wbp.getbob.link/webpixel/echo \u2014 net::ERR_ABORTED",
+              "GET https://cdn.shopify.com/proxy/7782de10772137f6e53c258d049eff66ad5f7cd5f38c6a19cd51759f2d7bf62d/api.goaffpro.com/loader.js?shop=good-monk.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://shopify-popup-client-scripts.s3.us-east-2.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://cdn.s3.pop-convert.com/pcjs.production.min.js?unique_id=good-monk.myshopify.com&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://script.pop-convert.com/new-micro/production.pc.min.js?unique_id=good-monk.myshopify.com&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://cdn.shopify.com/s/files/1/0597/3783/3627/files/tptinstall.min.js?v=1718591634&t=tapita-seo-script-tags&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://sr-cdn.shiprocket.in/sr-promise/static/uc.js?channel_id=4&sr_company_id=4554117&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shop/files/Slide_1_1d6cba61-397e-4378-95b3-c0aa593f9224.png?v=1789977210&width=150 \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "product",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Family Nutrition Mix: Multivitamin Powder for Better Health \u2013 Good Monk",
+            "load_time_seconds": 10.7,
+            "console_errors": [
+              "Failed to load resource: the server responded with a status of 500 ()",
+              "A bad HTTP response code (500) was received when fetching the script.",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934671162&cv=11&fst=1796934671162&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c90v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385422~123322201~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&rcb=4&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a71a63-ADB0-4226-15DD-39AE9503FAD0&excid=shp.05fd76c1-e439-40d2-b88f-fce640d9c710&tiba=Health%20Mix%20Powder%20Supplements%20Online%20for%20Daily%20Wellness%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1120920752.1796934660&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1161280399.1796934671&oidsrc=3&ecsid=685188401.1796934660&_tu=ABI&gcl_ctr=2~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fcollections%2Fall&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://sdk.pop-convert.com/sdk.js?unique_id=good-monk.myshopify.com&shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/918d9927.B2YMr5pB.js \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "GET https://connect.facebook.net//log/error?p=pixel&sl=2&v=2.9.445&e=%5BMeta%20pixel%5D%20Bot%20traffic%20detected%20and%20blocked%20-%20pixel_id%3A%20544195787773692&ue=0&rs=stable&rqm=FGET \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "select_variant",
+            "success": true,
+            "http_status": null,
+            "page_title": "",
+            "load_time_seconds": 0.02,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "No variant selector present (likely a single-variant product) \u2014 skipped.",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "add_to_cart",
+            "success": true,
+            "http_status": null,
+            "page_title": "Family Nutrition Mix: Multivitamin Powder for Better Health \u2013 Good Monk",
+            "load_time_seconds": 0.23,
+            "console_errors": [
+              "A bad HTTP response code (500) was received when fetching the script.",
+              "Failed to load resource: the server responded with a status of 500 ()"
+            ],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "cart",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 10.43,
+            "console_errors": [
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED",
+              "Access to XMLHttpRequest at 'https://alpenliebe20250305050635.shopflo.com/api/v1/spark' from origin 'https://www.goodmonk.in' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "Analytics request failed: a",
+              "Failed to load resource: net::ERR_FAILED"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934682283&cv=11&fst=1796934682283&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6c90v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938468~120213116~120385423~123322201~124706729~124706737~124896445&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk&top=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk&rcb=8&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a744d3-B934-4A11-DD76-D1A1685A03F6&excid=shp.05fd76c1-e439-40d2-b88f-fce640d9c710&tiba=Family%20Nutrition%20Mix%3A%20Multivitamin%20Powder%20for%20Better%20Health%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1120920752.1796934660&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1690623896.1796934682&oidsrc=3&ecsid=685188401.1796934660&_tu=ABI&gcl_ctr=3~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fproducts%2Fgood-monk&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1796934682287&cv=11&fst=1796934682287&fmt=8&bg=ffffff&guid=ON&async=1&en=view_item&gtm=45be6c90v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938468~120213116~120385423~123322201~124706729~124706737~124896445&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk%3Fvariant%3D45053123264818&rcb=8&label=uVeGCJ6Fn6gYEP7enZMp&gtm_ee=1&evnid=sh-61a744d9-2F75-4D07-928B-B9669824A483&excid=shp.05fd76c1-e439-40d2-b88f-fce640d9c710&frm=0&tiba=Family%20Nutrition%20Mix%3A%20Multivitamin%20Powder%20for%20Better%20Health%20%E2%80%93%20Good%20Monk&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&value=599&currency_code=INR&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1120920752.1796934660&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1316398508.1796934682&oidsrc=3&ecsid=685188401.1796934660&_tu=ABI&gcl_ctr=4~0~0~0&data=event%3Dview_item%3Bshopify_event_name%3Dproduct_viewed%3Becomm_prodid%3Dshopify_IN_8301159907634_45053123264818%3Becomm_totalvalue%3D599%3Becomm_pagetype%3Dproduct&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://autechadz.com/p21p9bd101u6uu7kb7bqb0b7.js \u2014 net::ERR_ABORTED",
+              "GET https://app.sagepilot.ai/whatsapp-widget.js \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/cart/add \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cart.json \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/c365963c.CsHOdHVW.js \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "POST https://alpenliebe20250305050635.shopflo.com/api/v1/spark \u2014 net::ERR_FAILED",
+              "GET https://shp.webengage.com/proxy/libphonenumber.js \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "checkout",
+            "success": false,
+            "http_status": null,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 0.04,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": "/home/runner/work/goodmonk-performance-command-center/goodmonk-performance-command-center/journey_screenshots/FNM_checkout_FAILED.png",
+            "error_message": "None of the configured selectors matched a visible element: [\"[data-testid='checkout-button']\", \"button[name='checkout']\", \"[aria-label*='Checkout' i]\", 'role=button[name=/checkout/i]', \"button:has-text('Checkout'), a:has-text('Checkout')\", '#checkout, .cart__checkout-button']",
+            "retried": 0,
+            "permanent_failure": true
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "date": "2026-11-13",
+          "time": "04:28:36",
+          "success": false
+        },
+        {
+          "date": "2026-11-13",
+          "time": "12:50:32",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "17:49:01",
+          "success": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "20:33:08",
+          "success": false
+        }
+      ],
+      "total_runs": 4,
+      "successful_runs": 0
+    }
+  ],
+  "overall_success_rate": 0.0
 }
