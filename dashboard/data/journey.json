@@ -1,607 +1,6 @@
 {
-  "generated_at": "2026-12-28T01:52:37",
+  "generated_at": "2026-12-28T09:07:25",
   "products": [
-    {
-      "product_name": "H50+",
-      "latest_status": "Failed",
-      "latest_failed_step": "checkout",
-      "latest_duration_seconds": 7.18,
-      "latest_details": {
-        "product_name": "H50+",
-        "product_url": "https://www.goodmonk.in/products/good-monk-50-nutrition-mix",
-        "started_at": "2026-12-27T21:45:07",
-        "finished_at": "2026-12-27T21:45:14",
-        "success": false,
-        "failed_step": "checkout",
-        "total_duration_seconds": 7.18,
-        "steps": [
-          {
-            "step_name": "homepage",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Good Monk - As Seen on Shark Tank | India's First Nutrition Health Mix",
-            "load_time_seconds": 1.8,
-            "console_errors": [
-              "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n",
-              "Failed to load resource: the server responded with a status of 403 ()",
-              "Failed to load resource: the server responded with a status of 404 ()"
-            ],
-            "js_errors": [
-              "closePopupSuccess is not defined",
-              "Unexpected token 'export'"
-            ],
-            "network_failures": [
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
-              "GET https://shop.app/pay/hop?analytics_trace_id=8bf7142b-7065-469d-9934-1a2c19e3b89f&target_origin=https%3A%2F%2Fwww.goodmonk.in&client_handle=good-monk.myshopify.com \u2014 net::ERR_BLOCKED_BY_RESPONSE",
-              "GET https://cdn.shopify.com/s/files/1/0748/8710/2770/files/FestiveFamilyNutritionMixAd_200x200.webp?v=1798020015 \u2014 net::ERR_ABORTED"
-            ],
-            "broken_images": [
-              "",
-              ""
-            ],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "collection",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Health Mix Powder Supplements Online for Daily Wellness \u2013 Good Monk",
-            "load_time_seconds": 1.38,
-            "console_errors": [],
-            "js_errors": [
-              "closePopupSuccess is not defined",
-              "Unexpected token 'export'"
-            ],
-            "network_failures": [
-              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
-              "POST https://bob-magic-checkout.getbob.link/shopify/generate-id \u2014 net::ERR_ABORTED",
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798407908418&cv=11&fst=1798407908418&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb9121797017zd9121797017xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938469~118131810~120213116~120385423~121049589~123322201~124896445~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2F&rcb=7&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-b976ebd6-8297-4320-1665-20F45827CE0B&excid=shp.f1fb1a0e-9a77-46c5-a8e9-67014ac5135d&tiba=Good%20Monk%20-%20As%20Seen%20on%20Shark%20Tank%20%7C%20India%27s%20First%20Nutrition%20Health%20Mix&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1494908290.1798407908&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1993386726.1798407908&oidsrc=3&ecsid=971803779.1798407908&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2F&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "POST https://www.goodmonk.in/apps/sagepilot/bootstrap?push=1 \u2014 net::ERR_ABORTED",
-              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
-              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
-              "POST https://api.shopflo.co/fp/api/v1/resolve \u2014 net::ERR_ABORTED",
-              "POST https://www.goodmonk.in/.well-known/shopify/monorail/unstable/produce_batch \u2014 net::ERR_ABORTED",
-              "POST https://www.goodmonk.in/cart/update.js \u2014 net::ERR_ABORTED",
-              "POST https://cubeapm-prod.shopflo.com/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=444&ck=0&s=5ec03ec2e85ccdc6&ref=https://checkout.shopflo.co/stable/&ptid=6b39673132752b15&af=err,spa,xhr,stn,ins&be=23&fe=312&dc=290&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1798407908644,%22n%22:0,%22f%22:1,%22dn%22:1,%22dne%22:1,%22c%22:1,%22s%22:1,%22ce%22:1,%22rq%22:11,%22rp%22:24,%22rpe%22:35,%22di%22:106,%22ds%22:313,%22de%22:313,%22dc%22:334,%22l%22:334,%22le%22:336%7D,%22navigation%22:%7B%7D%7D \u2014 net::ERR_ABORTED",
-              "GET https://api.shopflo.co/kratos/public/api/v1/merchant-apps?merchantId=2349a17d-4f2d-45bc-950e-d79e60c32615 \u2014 net::ERR_ABORTED",
-              "POST https://cubeapm-prod.shopflo.com/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=458&ck=0&s=5ec03ec2e85ccdc6&ref=https://checkout.shopflo.co/stable/&ptid=13604fdf23c44bcd&af=err,spa,xhr,stn,ins&be=21&fe=323&dc=307&fsh=0&perf=%7B%22timing%22:%7B%22of%22:1798407908646,%22n%22:0,%22f%22:1,%22dn%22:2,%22dne%22:2,%22c%22:2,%22s%22:2,%22ce%22:9,%22rq%22:9,%22rp%22:21,%22rpe%22:36,%22di%22:107,%22ds%22:329,%22de%22:329,%22dc%22:343,%22l%22:343,%22le%22:345%7D,%22navigation%22:%7B%7D%7D \u2014 net::ERR_ABORTED",
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
-            ],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "product",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Nutrition Mix: Multivitamin Powder For Seniors In Sachets | Good Monk",
-            "load_time_seconds": 1.83,
-            "console_errors": [],
-            "js_errors": [
-              "Unexpected token 'export'",
-              "e.handleErrorMessage is not a function",
-              "closePopupSuccess is not defined"
-            ],
-            "network_failures": [
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798407910240&cv=11&fst=1798407910240&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~118131810~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&rcb=17&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-b976f2ae-EDB7-4381-147D-4B2E4113911C&excid=shp.f1fb1a0e-9a77-46c5-a8e9-67014ac5135d&tiba=Health%20Mix%20Powder%20Supplements%20Online%20for%20Daily%20Wellness%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1494908290.1798407908&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1907256760.1798407910&oidsrc=3&ecsid=971803779.1798407908&_tu=ABI&gcl_ctr=2~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fcollections%2Fall&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
-              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
-              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/wa-logo-120.png \u2014 net::ERR_ABORTED",
-              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.x76XoM-2.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
-            ],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "select_variant",
-            "success": true,
-            "http_status": null,
-            "page_title": "",
-            "load_time_seconds": 0.05,
-            "console_errors": [],
-            "js_errors": [],
-            "network_failures": [],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "No variant selector present (likely a single-variant product) \u2014 skipped.",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "add_to_cart",
-            "success": true,
-            "http_status": null,
-            "page_title": "Nutrition Mix: Multivitamin Powder For Seniors In Sachets | Good Monk",
-            "load_time_seconds": 0.61,
-            "console_errors": [],
-            "js_errors": [],
-            "network_failures": [],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "cart",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Your Shopping Cart \u2013 Good Monk",
-            "load_time_seconds": 1.08,
-            "console_errors": [],
-            "js_errors": [
-              "closePopupSuccess is not defined",
-              "Unexpected token 'export'"
-            ],
-            "network_failures": [
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798407912131&cv=11&fst=1798407912131&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616985~115938466~115938469~118131810~119404697~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix&rcb=6&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-b976f7fb-2FBE-4FF8-E997-F364B9874D73&excid=shp.f1fb1a0e-9a77-46c5-a8e9-67014ac5135d&tiba=Nutrition%20Mix%3A%20Multivitamin%20Powder%20For%20Seniors%20In%20Sachets%20%7C%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1494908290.1798407908&ec_mode=c&oid=GG_830504589.1798407912&oidsrc=3&ecsid=971803779.1798407908&_tu=ABI&gcl_ctr=3~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fproducts%2Fgood-monk-50-nutrition-mix&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798407912136&cv=11&fst=1798407912136&fmt=8&bg=ffffff&guid=ON&async=1&en=view_item&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616985~115938466~115938469~118131810~119404697~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix&rcb=6&label=uVeGCJ6Fn6gYEP7enZMp&gtm_ee=1&evnid=sh-b976f803-E235-41E7-FC68-BB7C633493B2&excid=shp.f1fb1a0e-9a77-46c5-a8e9-67014ac5135d&frm=0&tiba=Nutrition%20Mix%3A%20Multivitamin%20Powder%20For%20Seniors%20In%20Sachets%20%7C%20Good%20Monk&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&value=649&currency_code=INR&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1494908290.1798407908&ec_mode=c&oid=GG_1299951047.1798407912&oidsrc=3&ecsid=971803779.1798407908&_tu=ABI&gcl_ctr=4~0~0~0&data=event%3Dview_item%3Bshopify_event_name%3Dproduct_viewed%3Becomm_prodid%3Dshopify_IN_8469030338866_45625354027314%3Becomm_totalvalue%3D649%3Becomm_pagetype%3Dproduct&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
-              "POST https://www.goodmonk.in/cart/add \u2014 net::ERR_ABORTED",
-              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
-              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
-              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
-              "POST https://autechadz.com/Qewqc/?async=true&panel=19 \u2014 net::ERR_ABORTED",
-              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/8552d950.CFRBeVS8.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
-            ],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "checkout",
-            "success": false,
-            "http_status": null,
-            "page_title": "Your Shopping Cart \u2013 Good Monk",
-            "load_time_seconds": 0.08,
-            "console_errors": [],
-            "js_errors": [],
-            "network_failures": [],
-            "broken_images": [],
-            "screenshot_path": "/home/runner/work/goodmonk-performance-command-center/goodmonk-performance-command-center/journey_screenshots/H50+_checkout_FAILED.png",
-            "error_message": "None of the configured selectors matched a visible element: [\"[data-testid='checkout-button']\", \"button[name='checkout']\", \"[aria-label*='Checkout' i]\", 'role=button[name=/checkout/i]', \"button:has-text('Checkout'), a:has-text('Checkout')\", '#checkout, .cart__checkout-button']",
-            "retried": 0,
-            "permanent_failure": true
-          }
-        ]
-      },
-      "timeline": [
-        {
-          "date": "2026-11-11",
-          "time": "02:32:30",
-          "success": false
-        },
-        {
-          "date": "2026-11-13",
-          "time": "12:50:33",
-          "success": false
-        },
-        {
-          "date": "2026-11-15",
-          "time": "07:30:08",
-          "success": false
-        },
-        {
-          "date": "2026-11-15",
-          "time": "15:15:28",
-          "success": false
-        },
-        {
-          "date": "2026-11-15",
-          "time": "20:46:48",
-          "success": false
-        },
-        {
-          "date": "2026-11-16",
-          "time": "07:36:13",
-          "success": false
-        },
-        {
-          "date": "2026-11-16",
-          "time": "17:49:02",
-          "success": false
-        },
-        {
-          "date": "2026-11-23",
-          "time": "01:17:37",
-          "success": false
-        },
-        {
-          "date": "2026-11-23",
-          "time": "22:21:48",
-          "success": false
-        },
-        {
-          "date": "2026-12-10",
-          "time": "20:33:09",
-          "success": false
-        },
-        {
-          "date": "2026-12-11",
-          "time": "10:45:43",
-          "success": false
-        },
-        {
-          "date": "2026-12-21",
-          "time": "18:29:13",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "01:54:57",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "08:07:22",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:11:26",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:46:06",
-          "success": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "02:07:44",
-          "success": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "09:42:10",
-          "success": false
-        },
-        {
-          "date": "2026-12-26",
-          "time": "01:57:54",
-          "success": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "10:53:10",
-          "success": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "17:14:36",
-          "success": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "21:45:21",
-          "success": false
-        }
-      ],
-      "total_runs": 22,
-      "successful_runs": 0
-    },
-    {
-      "product_name": "Fiber Fix",
-      "latest_status": "Failed",
-      "latest_failed_step": "checkout",
-      "latest_duration_seconds": 6.6,
-      "latest_details": {
-        "product_name": "Fiber Fix",
-        "product_url": "https://www.goodmonk.in/products/fiber-fix",
-        "started_at": "2026-12-28T01:52:29",
-        "finished_at": "2026-12-28T01:52:36",
-        "success": false,
-        "failed_step": "checkout",
-        "total_duration_seconds": 6.6,
-        "steps": [
-          {
-            "step_name": "homepage",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Good Monk - As Seen on Shark Tank | India's First Nutrition Health Mix",
-            "load_time_seconds": 1.43,
-            "console_errors": [
-              "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n",
-              "Failed to load resource: the server responded with a status of 403 ()"
-            ],
-            "js_errors": [
-              "closePopupSuccess is not defined",
-              "Unexpected token 'export'"
-            ],
-            "network_failures": [
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
-              "GET https://shop.app/pay/hop?analytics_trace_id=ce839524-eabe-45bb-a701-44ad59ef9ba6&target_origin=https%3A%2F%2Fwww.goodmonk.in&client_handle=good-monk.myshopify.com \u2014 net::ERR_BLOCKED_BY_RESPONSE"
-            ],
-            "broken_images": [
-              ""
-            ],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "collection",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Health Mix Powder Supplements Online for Daily Wellness \u2013 Good Monk",
-            "load_time_seconds": 1.4,
-            "console_errors": [
-              "Failed to load resource: the server responded with a status of 404 ()"
-            ],
-            "js_errors": [
-              "Unexpected token 'export'",
-              "closePopupSuccess is not defined"
-            ],
-            "network_failures": [
-              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
-              "POST https://bob-magic-checkout.getbob.link/shopify/generate-id \u2014 net::ERR_ABORTED",
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798422751125&cv=11&fst=1798422751125&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb9237203717zd9237203717xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118131809~119404697~120213116~120385422~121049589~123322201~124411062~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2F&rcb=2&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-ba5967cc-1786-40A5-9316-231A2FE3C3BE&excid=shp.8fe4c08e-0eeb-483f-9e6f-3eb1dc06c13d&tiba=Good%20Monk%20-%20As%20Seen%20on%20Shark%20Tank%20%7C%20India%27s%20First%20Nutrition%20Health%20Mix&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=471154110.1798422751&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_941783287.1798422751&oidsrc=3&ecsid=1545576068.1798422751&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2F&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
-              "GET https://www.goodmonk.in/cart.js \u2014 net::ERR_ABORTED",
-              "POST https://www.goodmonk.in/apps/ba-pop/app_metrics \u2014 net::ERR_ABORTED",
-              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.x76XoM-2.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/index-mXd-bvUS.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/assests-D77tV0YX.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/rolldown-runtime--KF6FaEf.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/auth-components-CXQS6nZm.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/cart-components-BlVBPcxB.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/checkout-components-Cxp2pBDv.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/common-components-Cjov6K5x.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/components-QsTSSArS.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/lib-CF_IX1SJ.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/auth-components-CXQS6nZm.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/cart-components-BlVBPcxB.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/checkout-components-Cxp2pBDv.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/components-QsTSSArS.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout.shopflo.co/stable/assets/lib-CF_IX1SJ.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
-            ],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "product",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Fibre Mix: Best Fibre Supplement Powder in India for digestion \u2013 Good Monk",
-            "load_time_seconds": 1.67,
-            "console_errors": [],
-            "js_errors": [
-              "Unexpected token 'export'",
-              "e.handleErrorMessage is not a function",
-              "closePopupSuccess is not defined"
-            ],
-            "network_failures": [
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798422752240&cv=11&fst=1798422752240&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616985~115938466~115938469~118131809~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&rcb=11&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-ba596c44-D22B-4AE4-9637-56C1DF232358&excid=shp.8fe4c08e-0eeb-483f-9e6f-3eb1dc06c13d&tiba=Health%20Mix%20Powder%20Supplements%20Online%20for%20Daily%20Wellness%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=471154110.1798422751&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_809282233.1798422752&oidsrc=3&ecsid=1545576068.1798422751&_tu=ABI&gcl_ctr=2~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fcollections%2Fall&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
-              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/wa-logo-120.png \u2014 net::ERR_ABORTED",
-              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/e68ed99d.C2DqiZO0.js \u2014 net::ERR_ABORTED",
-              "POST https://cubeapm-prod.shopflo.com/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=396&ck=0&s=09c1358b681431c7&ref=https://checkout.shopflo.co/stable/&ptid=35ed3983c4fa4ebc&af=err,spa,xhr,stn,ins&be=17&fe=301&dc=287&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1798422752095,%22n%22:0,%22f%22:1,%22dn%22:1,%22dne%22:1,%22c%22:1,%22s%22:1,%22ce%22:1,%22rq%22:2,%22rp%22:17,%22rpe%22:32,%22di%22:96,%22ds%22:304,%22de%22:304,%22dc%22:317,%22l%22:317,%22le%22:319%7D,%22navigation%22:%7B%7D%7D \u2014 net::ERR_ABORTED",
-              "POST https://cubeapm-prod.shopflo.com/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=400&ck=0&s=09c1358b681431c7&ref=https://checkout.shopflo.co/stable/&ptid=c3733328d6965ed5&af=err,spa,xhr,stn,ins&be=17&fe=310&dc=297&fsh=0&perf=%7B%22timing%22:%7B%22of%22:1798422752096,%22n%22:0,%22f%22:1,%22dn%22:1,%22dne%22:1,%22c%22:1,%22s%22:1,%22ce%22:1,%22rq%22:2,%22rp%22:17,%22rpe%22:35,%22di%22:303,%22ds%22:314,%22de%22:314,%22dc%22:326,%22l%22:326,%22le%22:327%7D,%22navigation%22:%7B%7D%7D \u2014 net::ERR_ABORTED",
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
-            ],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "select_variant",
-            "success": true,
-            "http_status": null,
-            "page_title": "",
-            "load_time_seconds": 0.03,
-            "console_errors": [],
-            "js_errors": [],
-            "network_failures": [],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "No variant selector present (likely a single-variant product) \u2014 skipped.",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "add_to_cart",
-            "success": true,
-            "http_status": null,
-            "page_title": "Fibre Mix: Best Fibre Supplement Powder in India for digestion \u2013 Good Monk",
-            "load_time_seconds": 0.46,
-            "console_errors": [],
-            "js_errors": [],
-            "network_failures": [],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "cart",
-            "success": true,
-            "http_status": 200,
-            "page_title": "Your Shopping Cart \u2013 Good Monk",
-            "load_time_seconds": 1.25,
-            "console_errors": [],
-            "js_errors": [
-              "closePopupSuccess is not defined",
-              "Unexpected token 'export'"
-            ],
-            "network_failures": [
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798422754188&cv=11&fst=1798422754188&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938469~118131809~120213116~120385422~121049589~123322201~124411064~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&rcb=16&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-ba597157-270D-4825-25A3-F724EF52FA4A&excid=shp.8fe4c08e-0eeb-483f-9e6f-3eb1dc06c13d&tiba=Fibre%20Mix%3A%20Best%20Fibre%20Supplement%20Powder%20in%20India%20for%20digestion%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=471154110.1798422751&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_772969326.1798422754&oidsrc=3&ecsid=1545576068.1798422751&_tu=ABI&gcl_ctr=3~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fproducts%2Ffiber-fix&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798422754194&cv=11&fst=1798422754194&fmt=8&bg=ffffff&guid=ON&async=1&en=view_item&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938469~118131809~120213116~120385422~121049589~123322201~124411064~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&rcb=16&label=uVeGCJ6Fn6gYEP7enZMp&gtm_ee=1&evnid=sh-ba59715c-81EE-46B1-3558-DC9E40239068&excid=shp.8fe4c08e-0eeb-483f-9e6f-3eb1dc06c13d&frm=0&tiba=Fibre%20Mix%3A%20Best%20Fibre%20Supplement%20Powder%20in%20India%20for%20digestion%20%E2%80%93%20Good%20Monk&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&value=749&currency_code=INR&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=471154110.1798422751&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_88324271.1798422754&oidsrc=3&ecsid=1545576068.1798422751&_tu=ABI&gcl_ctr=4~0~0~0&data=event%3Dview_item%3Bshopify_event_name%3Dproduct_viewed%3Becomm_prodid%3Dshopify_IN_9636753768754_49339502788914%3Becomm_totalvalue%3D749%3Becomm_pagetype%3Dproduct&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
-              "POST https://www.goodmonk.in/cart/add \u2014 net::ERR_ABORTED",
-              "POST https://autechadz.com/Nqpgw/?async=true&panel=19 \u2014 net::ERR_ABORTED",
-              "GET https://www.goodmonk.in/cart.js \u2014 net::ERR_ABORTED",
-              "POST https://g.clarity.ms/collect \u2014 net::ERR_ABORTED",
-              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/bddd747e.DZFiLrHK.js \u2014 net::ERR_ABORTED",
-              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
-            ],
-            "broken_images": [],
-            "screenshot_path": null,
-            "error_message": "",
-            "retried": 0,
-            "permanent_failure": false
-          },
-          {
-            "step_name": "checkout",
-            "success": false,
-            "http_status": null,
-            "page_title": "Your Shopping Cart \u2013 Good Monk",
-            "load_time_seconds": 0.08,
-            "console_errors": [],
-            "js_errors": [],
-            "network_failures": [],
-            "broken_images": [],
-            "screenshot_path": "/home/runner/work/goodmonk-performance-command-center/goodmonk-performance-command-center/journey_screenshots/FF_checkout_FAILED.png",
-            "error_message": "None of the configured selectors matched a visible element: [\"[data-testid='checkout-button']\", \"button[name='checkout']\", \"[aria-label*='Checkout' i]\", 'role=button[name=/checkout/i]', \"button:has-text('Checkout'), a:has-text('Checkout')\", '#checkout, .cart__checkout-button']",
-            "retried": 0,
-            "permanent_failure": true
-          }
-        ]
-      },
-      "timeline": [
-        {
-          "date": "2026-11-11",
-          "time": "02:32:30",
-          "success": false
-        },
-        {
-          "date": "2026-11-13",
-          "time": "12:50:33",
-          "success": false
-        },
-        {
-          "date": "2026-11-15",
-          "time": "07:30:08",
-          "success": false
-        },
-        {
-          "date": "2026-11-15",
-          "time": "15:15:28",
-          "success": false
-        },
-        {
-          "date": "2026-11-15",
-          "time": "20:46:48",
-          "success": false
-        },
-        {
-          "date": "2026-11-16",
-          "time": "07:36:13",
-          "success": false
-        },
-        {
-          "date": "2026-11-16",
-          "time": "17:49:02",
-          "success": false
-        },
-        {
-          "date": "2026-11-23",
-          "time": "01:17:38",
-          "success": false
-        },
-        {
-          "date": "2026-11-23",
-          "time": "22:21:49",
-          "success": false
-        },
-        {
-          "date": "2026-12-10",
-          "time": "20:33:10",
-          "success": false
-        },
-        {
-          "date": "2026-12-11",
-          "time": "10:45:43",
-          "success": false
-        },
-        {
-          "date": "2026-12-21",
-          "time": "18:29:13",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "01:54:57",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "08:07:22",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:11:26",
-          "success": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:46:07",
-          "success": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "02:07:44",
-          "success": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "09:42:10",
-          "success": false
-        },
-        {
-          "date": "2026-12-25",
-          "time": "02:01:38",
-          "success": false
-        },
-        {
-          "date": "2026-12-26",
-          "time": "01:57:55",
-          "success": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "10:53:10",
-          "success": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "17:14:36",
-          "success": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "21:45:22",
-          "success": false
-        },
-        {
-          "date": "2026-12-28",
-          "time": "01:52:36",
-          "success": false
-        }
-      ],
-      "total_runs": 24,
-      "successful_runs": 0
-    },
     {
       "product_name": "FNM",
       "latest_status": "Failed",
@@ -855,6 +254,587 @@
         }
       ],
       "total_runs": 4,
+      "successful_runs": 0
+    },
+    {
+      "product_name": "H50+",
+      "latest_status": "Failed",
+      "latest_failed_step": "checkout",
+      "latest_duration_seconds": 8.36,
+      "latest_details": {
+        "product_name": "H50+",
+        "product_url": "https://www.goodmonk.in/products/good-monk-50-nutrition-mix",
+        "started_at": "2026-12-28T09:07:08",
+        "finished_at": "2026-12-28T09:07:16",
+        "success": false,
+        "failed_step": "checkout",
+        "total_duration_seconds": 8.36,
+        "steps": [
+          {
+            "step_name": "homepage",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Good Monk - As Seen on Shark Tank | India's First Nutrition Health Mix",
+            "load_time_seconds": 2.13,
+            "console_errors": [
+              "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n",
+              "Failed to load resource: the server responded with a status of 403 ()",
+              "Failed to load resource: the server responded with a status of 404 ()"
+            ],
+            "js_errors": [
+              "closePopupSuccess is not defined",
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "GET https://shop.app/pay/hop?analytics_trace_id=7f1b0b58-9fe9-4f38-9311-bffca8253921&target_origin=https%3A%2F%2Fwww.goodmonk.in&client_handle=good-monk.myshopify.com \u2014 net::ERR_BLOCKED_BY_RESPONSE",
+              "GET https://cdn.shopify.com/s/files/1/0748/8710/2770/files/FestiveFamilyNutritionMixAd_200x200.webp?v=1798020015 \u2014 net::ERR_ABORTED"
+            ],
+            "broken_images": [
+              "",
+              ""
+            ],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "collection",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Health Mix Powder Supplements Online for Daily Wellness \u2013 Good Monk",
+            "load_time_seconds": 1.88,
+            "console_errors": [],
+            "js_errors": [
+              "closePopupSuccess is not defined",
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448829528&cv=11&fst=1798448829528&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zd9105248862xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2F&rcb=8&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe75547-17BA-4FA6-47F8-381FFB162764&excid=shp.d210edaf-7ed3-41e8-bc46-1e6d4952de7c&tiba=Good%20Monk%20-%20As%20Seen%20on%20Shark%20Tank%20%7C%20India%27s%20First%20Nutrition%20Health%20Mix&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=939764876.1798448829&ec_mode=c&oid=GG_585508896.1798448830&oidsrc=3&ecsid=1234405264.1798448830&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2F&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "POST https://magic-checkout.bonb.io/push-event \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/cart/update.js \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/8552d950.CFRBeVS8.js \u2014 net::ERR_ABORTED",
+              "POST https://cubeapm-prod.shopflo.com/events/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=1116&ck=0&s=0bd6a662d1e34bfc&ref=https://checkout.shopflo.co/stable/&ptid=f8a95946f5fc98ec \u2014 net::ERR_ABORTED",
+              "POST https://cubeapm-prod.shopflo.com/events/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=1112&ck=0&s=0bd6a662d1e34bfc&ref=https://checkout.shopflo.co/stable/&ptid=483e3b75b6a50fc5 \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "product",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Nutrition Mix: Multivitamin Powder For Seniors In Sachets | Good Monk",
+            "load_time_seconds": 1.97,
+            "console_errors": [],
+            "js_errors": [
+              "Unexpected token 'export'",
+              "e.handleErrorMessage is not a function",
+              "closePopupSuccess is not defined"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448832179&cv=11&fst=1798448832179&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~119860443~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&rcb=7&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe75f84-F22D-4B8E-7BD1-ED033CE9A615&excid=shp.d210edaf-7ed3-41e8-bc46-1e6d4952de7c&tiba=Health%20Mix%20Powder%20Supplements%20Online%20for%20Daily%20Wellness%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=939764876.1798448829&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_430653602.1798448832&oidsrc=3&ecsid=1234405264.1798448830&_tu=ABI&gcl_ctr=2~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fcollections%2Fall&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "select_variant",
+            "success": true,
+            "http_status": null,
+            "page_title": "",
+            "load_time_seconds": 0.07,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "No variant selector present (likely a single-variant product) \u2014 skipped.",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "add_to_cart",
+            "success": true,
+            "http_status": null,
+            "page_title": "Nutrition Mix: Multivitamin Powder For Seniors In Sachets | Good Monk",
+            "load_time_seconds": 0.62,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "cart",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 1.12,
+            "console_errors": [],
+            "js_errors": [
+              "closePopupSuccess is not defined",
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448834090&cv=11&fst=1798448834090&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix&rcb=17&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe76302-A7A2-457C-4B01-D825DEB5E13A&excid=shp.d210edaf-7ed3-41e8-bc46-1e6d4952de7c&tiba=Nutrition%20Mix%3A%20Multivitamin%20Powder%20For%20Seniors%20In%20Sachets%20%7C%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=939764876.1798448829&ec_mode=c&oid=GG_1621483882.1798448834&oidsrc=3&ecsid=1234405264.1798448830&_tu=ABI&gcl_ctr=3~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fproducts%2Fgood-monk-50-nutrition-mix&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448834096&cv=11&fst=1798448834096&fmt=8&bg=ffffff&guid=ON&async=1&en=view_item&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~121049589~123322201~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Fgood-monk-50-nutrition-mix&rcb=17&label=uVeGCJ6Fn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe7630e-D835-4A7E-C242-91D8E4EFD1A9&excid=shp.d210edaf-7ed3-41e8-bc46-1e6d4952de7c&frm=0&tiba=Nutrition%20Mix%3A%20Multivitamin%20Powder%20For%20Seniors%20In%20Sachets%20%7C%20Good%20Monk&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&value=649&currency_code=INR&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=939764876.1798448829&ec_mode=c&oid=GG_1904560432.1798448834&oidsrc=3&ecsid=1234405264.1798448830&_tu=ABI&gcl_ctr=4~0~0~0&data=event%3Dview_item%3Bshopify_event_name%3Dproduct_viewed%3Becomm_prodid%3Dshopify_IN_8469030338866_45625354027314%3Becomm_totalvalue%3D649%3Becomm_pagetype%3Dproduct&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/cart/add \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "POST https://autechadz.com/kGJxl/?async=true&panel=19 \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "checkout",
+            "success": false,
+            "http_status": null,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 0.07,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": "/home/runner/work/goodmonk-performance-command-center/goodmonk-performance-command-center/journey_screenshots/H50+_checkout_FAILED.png",
+            "error_message": "None of the configured selectors matched a visible element: [\"[data-testid='checkout-button']\", \"button[name='checkout']\", \"[aria-label*='Checkout' i]\", 'role=button[name=/checkout/i]', \"button:has-text('Checkout'), a:has-text('Checkout')\", '#checkout, .cart__checkout-button']",
+            "retried": 0,
+            "permanent_failure": true
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "date": "2026-11-13",
+          "time": "12:50:33",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "07:30:08",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "15:15:28",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "20:46:48",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "07:36:13",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "17:49:02",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "01:17:37",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "22:21:48",
+          "success": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "20:33:09",
+          "success": false
+        },
+        {
+          "date": "2026-12-11",
+          "time": "10:45:43",
+          "success": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:29:13",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "01:54:57",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "08:07:22",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:11:26",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:46:06",
+          "success": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "02:07:44",
+          "success": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "09:42:10",
+          "success": false
+        },
+        {
+          "date": "2026-12-26",
+          "time": "01:57:54",
+          "success": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "10:53:10",
+          "success": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "17:14:36",
+          "success": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "21:45:21",
+          "success": false
+        },
+        {
+          "date": "2026-12-28",
+          "time": "09:07:24",
+          "success": false
+        }
+      ],
+      "total_runs": 22,
+      "successful_runs": 0
+    },
+    {
+      "product_name": "Fiber Fix",
+      "latest_status": "Failed",
+      "latest_failed_step": "checkout",
+      "latest_duration_seconds": 7.16,
+      "latest_details": {
+        "product_name": "Fiber Fix",
+        "product_url": "https://www.goodmonk.in/products/fiber-fix",
+        "started_at": "2026-12-28T09:07:16",
+        "finished_at": "2026-12-28T09:07:23",
+        "success": false,
+        "failed_step": "checkout",
+        "total_duration_seconds": 7.16,
+        "steps": [
+          {
+            "step_name": "homepage",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Good Monk - As Seen on Shark Tank | India's First Nutrition Health Mix",
+            "load_time_seconds": 1.49,
+            "console_errors": [
+              "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n",
+              "Failed to load resource: the server responded with a status of 403 ()"
+            ],
+            "js_errors": [
+              "closePopupSuccess is not defined",
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB",
+              "GET https://shop.app/pay/hop?analytics_trace_id=6458bbd9-3a20-44bc-bef0-187c109fcf4d&target_origin=https%3A%2F%2Fwww.goodmonk.in&client_handle=good-monk.myshopify.com \u2014 net::ERR_BLOCKED_BY_RESPONSE",
+              "GET https://cdn.shopify.com/s/files/1/0748/8710/2770/files/FestiveFamilyNutritionMixAd_200x200.webp?v=1798020015 \u2014 net::ERR_ABORTED"
+            ],
+            "broken_images": [
+              "",
+              ""
+            ],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "collection",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Health Mix Powder Supplements Online for Daily Wellness \u2013 Good Monk",
+            "load_time_seconds": 1.45,
+            "console_errors": [
+              "Failed to load resource: the server responded with a status of 404 ()"
+            ],
+            "js_errors": [
+              "Unexpected token 'export'",
+              "closePopupSuccess is not defined"
+            ],
+            "network_failures": [
+              "GET https://checkout.shopflo.co/stable/?shop_url=www.goodmonk.in&default_view=PAYMENTS&prewarm=true&build=mXd-bvUS \u2014 net::ERR_ABORTED",
+              "POST https://bob-magic-checkout.getbob.link/shopify/generate-id \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448837822&cv=11&fst=1798448837822&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938468~120213116~120385422~121049589~123322203~124896445~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2F&rcb=9&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe774a2-1017-4992-ABD3-0144B2FC9ADD&excid=shp.abf46385-d29a-41ae-8849-2b7fb93d6d33&tiba=Good%20Monk%20-%20As%20Seen%20on%20Shark%20Tank%20%7C%20India%27s%20First%20Nutrition%20Health%20Mix&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1788956646.1798448838&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_907934174.1798448838&oidsrc=3&ecsid=1797666042.1798448838&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2F&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/goodmonk.js?shop=good-monk.myshopify.com \u2014 net::ERR_ABORTED",
+              "POST https://otlp-http-production.shopifysvc.com/v1/metrics \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/.well-known/shopify/monorail/unstable/produce_batch \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/apps/ba-pop/app_metrics \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "product",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Fibre Mix: Best Fibre Supplement Powder in India for digestion \u2013 Good Monk",
+            "load_time_seconds": 2.05,
+            "console_errors": [],
+            "js_errors": [
+              "Unexpected token 'export'",
+              "e.handleErrorMessage is not a function",
+              "closePopupSuccess is not defined"
+            ],
+            "network_failures": [
+              "POST https://www.goodmonk.in/apps/sagepilot/bootstrap?push=1 \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448839482&cv=11&fst=1798448839482&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616985~115938465~115938468~119404696~120213116~120385423~121049589~123322203~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fcollections%2Fall&rcb=13&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe7798a-EC38-400A-6A2C-910CE88FC3D9&excid=shp.abf46385-d29a-41ae-8849-2b7fb93d6d33&tiba=Health%20Mix%20Powder%20Supplements%20Online%20for%20Daily%20Wellness%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1788956646.1798448838&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&ec_mode=c&oid=GG_1193478971.1798448839&oidsrc=3&ecsid=1797666042.1798448838&_tu=ABI&gcl_ctr=2~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fcollections%2Fall&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "GET https://whatsapp-widget.s3.ap-south-1.amazonaws.com/wa-logo-120.png \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/8552d950.CFRBeVS8.js \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/cart/update.js \u2014 net::ERR_ABORTED",
+              "POST https://cubeapm-prod.shopflo.com/events/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=1182&ck=0&s=76147c836f651a56&ref=https://checkout.shopflo.co/stable/&ptid=0b7a0629971e9022 \u2014 net::ERR_ABORTED",
+              "POST https://cubeapm-prod.shopflo.com/events/1/NRJS-123456789abcdef0123?a=shopflo-frontend&sa=1&v=1.278.3&t=Unnamed%20Transaction&rst=1174&ck=0&s=76147c836f651a56&ref=https://checkout.shopflo.co/stable/&ptid=61f3822b99063c26 \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "select_variant",
+            "success": true,
+            "http_status": null,
+            "page_title": "",
+            "load_time_seconds": 0.05,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "No variant selector present (likely a single-variant product) \u2014 skipped.",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "add_to_cart",
+            "success": true,
+            "http_status": null,
+            "page_title": "Fibre Mix: Best Fibre Supplement Powder in India for digestion \u2013 Good Monk",
+            "load_time_seconds": 0.61,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "cart",
+            "success": true,
+            "http_status": 200,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 1.07,
+            "console_errors": [],
+            "js_errors": [
+              "closePopupSuccess is not defined",
+              "Unexpected token 'export'"
+            ],
+            "network_failures": [
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448841464&cv=11&fst=1798448841464&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~120213116~120385423~121049589~123322203~124896445~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&rcb=6&label=ihb4CJuFn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe780a6-2DF3-4FAE-5578-4911900F077E&excid=shp.abf46385-d29a-41ae-8849-2b7fb93d6d33&tiba=Fibre%20Mix%3A%20Best%20Fibre%20Supplement%20Powder%20in%20India%20for%20digestion%20%E2%80%93%20Good%20Monk&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1788956646.1798448838&ec_mode=c&oid=GG_1130431611.1798448841&oidsrc=3&ecsid=1797666042.1798448838&_tu=ABI&gcl_ctr=3~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fproducts%2Ffiber-fix&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://www.googleadservices.com/ccm/conversion/11046186878/?random=1798448841470&cv=11&fst=1798448841470&fmt=8&bg=ffffff&guid=ON&async=1&en=view_item&gtm=45be6cg1v9105248862za200zb898864600zd898864600xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~120213116~120385423~121049589~123322203~124896445~125040403~125040411&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.goodmonk.in%2Fproducts%2Ffiber-fix&rcb=6&label=uVeGCJ6Fn6gYEP7enZMp&gtm_ee=1&evnid=sh-bbe780ad-A767-4BE7-68C9-E5C6DFEC7C54&excid=shp.abf46385-d29a-41ae-8849-2b7fb93d6d33&frm=0&tiba=Fibre%20Mix%3A%20Best%20Fibre%20Supplement%20Powder%20in%20India%20for%20digestion%20%E2%80%93%20Good%20Monk&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&value=749&currency_code=INR&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1788956646.1798448838&ec_mode=c&oid=GG_1131900090.1798448841&oidsrc=3&ecsid=1797666042.1798448838&_tu=ABI&gcl_ctr=4~0~0~0&data=event%3Dview_item%3Bshopify_event_name%3Dproduct_viewed%3Becomm_prodid%3Dshopify_IN_9636753768754_49339502788914%3Becomm_totalvalue%3D749%3Becomm_pagetype%3Dproduct&category=acrcp_v1_512&em=tv.1&emd=tvd.1 \u2014 net::ERR_ABORTED",
+              "POST https://www.goodmonk.in/cart/add \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "POST https://uc.shiprocket.in/v1/track/user \u2014 net::ERR_ABORTED",
+              "POST https://autechadz.com/KJOBv/?async=true&panel=19 \u2014 net::ERR_ABORTED",
+              "GET https://www.goodmonk.in/cdn/shopifycloud/checkout-web/assets/c1/1bf0b884.BlHJyb2w.js \u2014 net::ERR_ABORTED",
+              "GET https://checkout-merchant.snapmint.com/js/v1/9744 \u2014 net::ERR_BLOCKED_BY_ORB"
+            ],
+            "broken_images": [],
+            "screenshot_path": null,
+            "error_message": "",
+            "retried": 0,
+            "permanent_failure": false
+          },
+          {
+            "step_name": "checkout",
+            "success": false,
+            "http_status": null,
+            "page_title": "Your Shopping Cart \u2013 Good Monk",
+            "load_time_seconds": 0.08,
+            "console_errors": [],
+            "js_errors": [],
+            "network_failures": [],
+            "broken_images": [],
+            "screenshot_path": "/home/runner/work/goodmonk-performance-command-center/goodmonk-performance-command-center/journey_screenshots/FF_checkout_FAILED.png",
+            "error_message": "None of the configured selectors matched a visible element: [\"[data-testid='checkout-button']\", \"button[name='checkout']\", \"[aria-label*='Checkout' i]\", 'role=button[name=/checkout/i]', \"button:has-text('Checkout'), a:has-text('Checkout')\", '#checkout, .cart__checkout-button']",
+            "retried": 0,
+            "permanent_failure": true
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "date": "2026-11-13",
+          "time": "12:50:33",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "07:30:08",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "15:15:28",
+          "success": false
+        },
+        {
+          "date": "2026-11-15",
+          "time": "20:46:48",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "07:36:13",
+          "success": false
+        },
+        {
+          "date": "2026-11-16",
+          "time": "17:49:02",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "01:17:38",
+          "success": false
+        },
+        {
+          "date": "2026-11-23",
+          "time": "22:21:49",
+          "success": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "20:33:10",
+          "success": false
+        },
+        {
+          "date": "2026-12-11",
+          "time": "10:45:43",
+          "success": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:29:13",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "01:54:57",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "08:07:22",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:11:26",
+          "success": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:46:07",
+          "success": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "02:07:44",
+          "success": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "09:42:10",
+          "success": false
+        },
+        {
+          "date": "2026-12-25",
+          "time": "02:01:38",
+          "success": false
+        },
+        {
+          "date": "2026-12-26",
+          "time": "01:57:55",
+          "success": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "10:53:10",
+          "success": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "17:14:36",
+          "success": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "21:45:22",
+          "success": false
+        },
+        {
+          "date": "2026-12-28",
+          "time": "01:52:36",
+          "success": false
+        },
+        {
+          "date": "2026-12-28",
+          "time": "09:07:24",
+          "success": false
+        }
+      ],
+      "total_runs": 24,
       "successful_runs": 0
     }
   ],
