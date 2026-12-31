@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-31T03:18:24",
+  "generated_at": "2026-12-31T11:48:29",
   "recent_alerts": [
+    {
+      "Date": "2026-12-31",
+      "Time": "11:48:01",
+      "Alert Type": "google_sheets_failure",
+      "Severity": "critical",
+      "Module": "sheets",
+      "Affected Page": "",
+      "Message": "sheets/google_sheets_failure succeeded again after 1 consecutive failure(s).",
+      "Root Cause": "",
+      "Status": "Recovered",
+      "Occurrence Count": 1
+    },
     {
       "Date": "2026-12-31",
       "Time": "03:17:53",
@@ -348,18 +360,6 @@
       "Root Cause": "",
       "Status": "Recovered",
       "Occurrence Count": 1
-    },
-    {
-      "Date": "2026-12-23",
-      "Time": "08:06:48",
-      "Alert Type": "google_sheets_failure",
-      "Severity": "critical",
-      "Module": "sheets",
-      "Affected Page": "",
-      "Message": "sheets/google_sheets_failure succeeded again after 1 consecutive failure(s).",
-      "Root Cause": "",
-      "Status": "Recovered",
-      "Occurrence Count": 1
     }
   ],
   "active_alerts": [
@@ -413,6 +413,18 @@
     }
   ],
   "recovered_alerts": [
+    {
+      "Date": "2026-12-31",
+      "Time": "11:48:01",
+      "Alert Type": "google_sheets_failure",
+      "Severity": "critical",
+      "Module": "sheets",
+      "Affected Page": "",
+      "Message": "sheets/google_sheets_failure succeeded again after 1 consecutive failure(s).",
+      "Root Cause": "",
+      "Status": "Recovered",
+      "Occurrence Count": 1
+    },
     {
       "Date": "2026-12-31",
       "Time": "03:17:53",
@@ -640,18 +652,6 @@
       "Root Cause": "",
       "Status": "Recovered",
       "Occurrence Count": 4
-    },
-    {
-      "Date": "2026-12-25",
-      "Time": "21:49:42",
-      "Alert Type": "google_sheets_failure",
-      "Severity": "critical",
-      "Module": "sheets",
-      "Affected Page": "",
-      "Message": "sheets/google_sheets_failure succeeded again after 4 consecutive failure(s).",
-      "Root Cause": "",
-      "Status": "Recovered",
-      "Occurrence Count": 4
     }
   ],
   "severity_counts": {
@@ -664,7 +664,7 @@
   "trend": [
     {
       "date": "2026-11-10",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-11-11",
